@@ -1,0 +1,13 @@
+﻿실험,스케일링,알고리즘,k,실루엣,그룹별 시장 수
+실험1-가,없음(빈 값만 채움),K-Means,3,0.8544,0:1343 / 1:3 / 2:57
+실험1-나,Pipeline(log1p+StandardScaler),K-Means,3,0.1508,0:329 / 1:310 / 2:764
+실험2-KMeans,Pipeline(log1p+StandardScaler),K-Means,3,0.1508,0:329 / 1:310 / 2:764
+실험2-계층,Pipeline(log1p+StandardScaler),Agglomerative(ward),3,0.1305,0:671 / 1:666 / 2:66
+실험2-GMM,Pipeline(log1p+StandardScaler),GaussianMixture,3,0.1406,0:31 / 1:633 / 2:739
+실험4-k2,Pipeline(log1p+StandardScaler),K-Means,2,0.2035,0:968 / 1:435
+실험4-k3,Pipeline(log1p+StandardScaler),K-Means,3,0.1508,0:329 / 1:310 / 2:764
+실험4-k4,Pipeline(log1p+StandardScaler),K-Means,4,0.1388,0:198 / 1:361 / 2:545 / 3:299
+실험4-k5,Pipeline(log1p+StandardScaler),K-Means,5,0.1409,0:186 / 1:195 / 2:338 / 3:204 / 4:480
+실험4-k6,Pipeline(log1p+StandardScaler),K-Means,6,0.1331,0:191 / 1:152 / 2:222 / 3:242 / 4:488 / 5:108
+실험4-k7,Pipeline(log1p+StandardScaler),K-Means,7,0.1498,0:191 / 1:147 / 2:219 / 3:181 / 4:495 / 5:104 / 6:66
+실험4-k8,Pipeline(log1p+StandardScaler),K-Means,8,0.1587,0:101 / 1:139 / 2:212 / 3:168 / 4:140 / 5:155 / 6:422 / 7:66
